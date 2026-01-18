@@ -1,0 +1,4 @@
+1-The link for the style.css is written incorrectly (styles.css)
+2-the variable for the button with the id toggle is missing an e at the end (toggl)
+3-the variable for the body is wriiten inccorectlt as its missing a y at the end (bod)
+4-There are no parantheses in the function
